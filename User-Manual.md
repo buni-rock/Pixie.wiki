@@ -13,17 +13,17 @@ The output data/ground truth is saved in various formats (json, binary maps, ima
 
 # Configurations
 ## First startup
-In the first start up, the application will pop-up a file chooser window in which the user can select an image. Once the image is selected, a new user configuration window will pop-up.
+In the first start up, the application will pop-up a file chooser window in which the user can select an image. Once the image is selected, a _new user configuration window_ will pop-up.
 
 ![](https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/screen_config.png)
 
-Using this screen the user can configure his preferred DPI size. This step is necessary for Windows (8.1, 10) and Linux operating systems which use a different DPI than the standard one. In Windows 8.1 this can be adjusted using the slider. 
+Using this screen the user can configure his preferred DPI size. This step is necessary for Windows (8.1, 10) and Linux operating systems which use a different DPI than the standard one. In Windows 8.1 this can be adjusted using the [slider](#windows-dpi-configuration). 
 
-The user can select one of the predefined values, the radio buttons from the Default Values panel, or he can specify a different value using the DPI value text box. Once a selection has been made, the user can press the Preview button; once the button is pressed, the Pixie's GUI will be adjusted accordingly. At this step, the user shall try to choose a value which will stretch/enlarge the GUI at the maximum.
+The user can select one of the predefined values, the radio buttons from the **Default Values** panel, or he can specify a different value using the **DPI value** text box. Once a selection has been made, the user can press the **Preview** button; once the button is pressed, the Pixie's GUI will be adjusted accordingly. At this step, the user shall try to choose a value which will stretch/enlarge the GUI at the maximum.
 
-Caution: If the user chooses a greater value than the optimal one, the previously selected image will not be correctly displayed; the image will look like being cropped. In this case, the user has to choose a different DPI value.
+**Caution**: If the user chooses a greater value than the optimal one, the previously selected image will not be correctly displayed; the image will look like being cropped. In this case, the user has to choose a different DPI value.
 
-During the first startup, we strongly encourage the user to define the Frame and Object attributes. 
+During the first startup, we strongly encourage the user to define the [Frame and Object attributes](#attributes-definition). 
 
 ## General configurations
 The following general configurations are available:
@@ -37,14 +37,14 @@ The image export panel provides the option to export the user's work:
 * export original image
 * export working panel
 * export semantic segmentation result
-* export a joined images (original + semantic, original + working panel, working panel + semantic and so on).
+* export a _joined images_ (original + semantic, original + working panel, working panel + semantic and so on).
 ![](https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/image_export.png)
 
-If the **Automatically export every frame checkbox** is marked, then based on the user's selection the images will be automatically exported when Next button in the navigation panel is pressed. The files will be saved in the user defined **Save to path**.
+If the **Automatically export every frame checkbox** is marked, then based on the user's selection the images will be automatically exported when [Next button in the navigation panel](#gui-description) is pressed. The files will be saved in the user defined **Save to path**.
 
 Alternatively, the user can manually save the desired images using the Exports menu. The images will be saved in the **Save to path** file location.
 
-Pressing the Exports → Joined Images, a new window will pop-up for configuring the joined image. The user can press click in any of the images (left or right) and they will open in a zoomed window. Once the user selects his preferred export configuration (e.g. working + semantic), he can press **Export **button and the image will be saved in the **Save to path** location.
+Pressing the Exports → Joined Images, a new window will pop-up for configuring the joined image. The user can press click in any of the images (left or right) and they will open in a zoomed window. Once the user selects his preferred export configuration (e.g. working + semantic), he can press **Export** button and the image will be saved in the **Save to path** location.
 ![](https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/joined_images.png) 
 ![](https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/Tesla_cameras_JoinedImages.PNG)
 # Attributes definition
@@ -78,7 +78,7 @@ The objects attributes definition is done using the configuration window Options
 For adding a new attribute, the user has to select one category and then just write the new attribute in the text area located in the lower part of the window and press **Add **button or press **Enter**. In the image above, the Speed limits has been selected, hence writing a value into the text area will add the new attribute in the Speed limits category.
 
 ## Frame/Scene Attributes Definition
-Currently the frame/scene attributes are implemented for automotive industry and they can be defined similarly to object attributes. 
+Currently the frame/scene attributes are implemented for automotive industry and they can be defined similarly to [object attributes](#object-attributes-definition). 
 ![](https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/frame_attributes_window.png)
 
 # Image/Frame annotation
@@ -105,7 +105,7 @@ This extra information is purely optional but it might be helpful for some parti
 ## Bounding Box Labeling
 By default, Pixie starts preselecting the Bounding Box mode. In case the Bounding Box mode is not selected, the user can manually choose it from the **Label Type** panel.
 ![](https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/label_type.png)
-Once the Bounding Box mode is selected, the user can start drawing Bounding Boxes on the Working panel. After a Bounding Box has been drawn, a new window will pop-up for further object edits. The following actions are available in the Edit Object window:
+Once the Bounding Box mode is selected, the user can start drawing Bounding Boxes on the [Working panel](#gui-description). After a Bounding Box has been drawn, a new window will pop-up for further object edits. The following actions are available in the [Edit Object window](#edit-bounding-box-object):
 
 |Action|Description|
 |---|---|
@@ -115,27 +115,27 @@ Once the Bounding Box mode is selected, the user can start drawing Bounding Boxe
 |Highlight|It will highlight the original image. This operation doesn't alter the original image.|
 |Restore Pos|It reverts all the resize/move actions.|
 
-The Edit Object window opens in max zoomed mode for letting the user to perform a first quality check of BBox's position. At max zoomed size, it shall be easily visible if the BBox is drawn at pixel level precision. The user can zoom in/out using the mouse scroll. Once a new zoom in/out level has been set it will be saved as object preference and next time when the Edit Object window is opened for that object it will use the user's zooming level. The BBox can be adjusted using the options from Edit menu or the keyboard shortcuts. Once the BBox position has been properly set, the user can go on by setting the object attributes and finally save the object. 
+The [Edit Object window](#edit-bounding-box-object) opens in max zoomed mode for letting the user to perform a first quality check of BBox's position. At max zoomed size, it shall be easily visible if the BBox is drawn at pixel level precision. The user can zoom in/out using the mouse scroll. Once a new zoom in/out level has been set it will be saved as object preference and next time when the [Edit Object window](#edit-bounding-box-object) is opened for that object it will use the user's zooming level. The BBox can be adjusted using the options from Edit menu or the [keyboard shortcuts](#hotkeys). Once the BBox position has been properly set, the user can go on by setting the object attributes and finally save the object. 
 
 ## Polygon Labeling
 The Polygon labeling is initiated by selecting the **Polygon **followed by pressing the **+** symbol in **Label Type** panel.
 
 ![](https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/label_type.png)
 
-After the previously mentioned actions have been performed, the user can start drawing polygons in the Working panel. Once the user has finished drawing the polygon, he has to to save it by pressing the **S** button in **Label Type** panel. At this point the Edit Object window will pop-up letting the user to set the object attributes.
+After the previously mentioned actions have been performed, the user can start drawing polygons in the [Working panel](#gui-description). Once the user has finished drawing the polygon, he has to to save it by pressing the **S** button in **Label Type** panel. At this point the [Edit Object window](#edit-bounding-box-object) will pop-up letting the user to set the object attributes.
 
 **Important**: At the date of writing the document, 10.10.2017, the polygon's position/coordinates cannot be adjusted; this feature will be implemented in the next release
 
 ## Semantic Segmentation
 ### Basic usage
-The Semantic Segmentation labeling is initiated by selecting the **Scribble **followed by pressing the **+** symbol in **Label Type** panel.
+The Semantic Segmentation labeling is initiated by selecting the **Scribble** followed by pressing the **+** symbol in **Label Type** panel.
 ![](https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/label_type.png)
 
-After pressing the **+** button, the user can start drawing a first BBox on the Working panel. This BBox crops the area marked by the user and opens a new window for performing the semantic segmentation.
+After pressing the **+** button, the user can start drawing a first BBox on the [Working panel](#gui-description). This BBox crops the area marked by the user and opens a new window for performing the semantic segmentation.
 
 ![](https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/crop_window.png)
 
-The left image represents the user's cropped area while the right side image shows the output of the semantic segmentation algorithm. The cropped image can be adjusted (increase/decrease size, move the crop) using the options from Edit menu or using the keyboard shortcuts. 
+The left image represents the user's cropped area while the right side image shows the output of the semantic segmentation algorithm. The cropped image can be adjusted (increase/decrease size, move the crop) using the options from Edit menu or using the [keyboard shortcuts](#hotkeys). 
 
 The semantic segmentation starts by drawing some scribbles on the left side image. By default, the red radio button bkg is selected; this is used for marking the background information (not relevant for object) while the green radio button obj is used for marking the object.
 
@@ -145,20 +145,20 @@ As can be seen in above image, just drawing 2 scribbles for delimiting each obje
 
 ![](https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/draw_scribbles_step2.png)
 
-In the second step, some further scribbles have been drawn for background but also for object in order to create a better delimitation of them. As can be seen in above picture, the stop traffic sign is almost perfect. If the user is not satisfied with the current output, he can continue drawing further scribbles for performing even a better delimitation. In case the result's quality is good enough, the user can continue by selecting the object's attributes and then save the object. After the object is saved, the application will return to main window. In the semantic preview panel, the user can visualize all the segmented objects.
+In the second step, some further scribbles have been drawn for background but also for object in order to create a better delimitation of them. As can be seen in above picture, the stop traffic sign is almost perfect. If the user is not satisfied with the current output, he can continue drawing further scribbles for performing even a better delimitation. In case the result's quality is good enough, the user can continue by selecting the object's attributes and then save the object. After the object is saved, the application will return to main window. In the [semantic preview panel](#gui-description), the user can visualize all the segmented objects.
 
 **Important**: At the date of writing the document, 10.10.2017, the zooming is not implemented for this type of labeling; this feature will be implemented in the next release
 
 **Hint**: while in cropped image window, pressing a click on the right side image, a new window will pop-up in which the semantic segmentation result is max zoomed out. This shall help the user to decide if the generated ground truth fulfills the requirements.
 
-**Hint**: pressing a click on semantic preview panel, a zoomed window will pop-up for visualizing the semantic segmentation result.
+**Hint**: pressing a click on [semantic preview panel](#gui-description), a zoomed window will pop-up for visualizing the semantic segmentation result.
 
 ### Advanced usages
 #### Filtering
 Sometimes the algorithm provides in its output some sparse pixels which do not belong the object (they sparse pixels are marked with blue circle bellow)
 ![](https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/semantic_not_filtered.png)
 
-Using the Filter Obj Map button, these pixels are removed. This button can be pressed several times till all the undesired pixels are removed. The filtering functionality is provided in the semantic segmentation result zoomed window too.
+Using the **Filter Obj Map** button, these pixels are removed. This button can be pressed several times till all the undesired pixels are removed. The filtering functionality is provided in the semantic segmentation result zoomed window too.
 
 <img src="https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/filter_zoom.png" alt="filter_zoom" height="400" width="400"/>
 
@@ -217,4 +217,4 @@ In multi crop semantic segmentation labeling, the user has to select the object 
 ![](https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/Hotkeys.png)
 
 ## Windows DPI configuration 
-![](https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/Windows_DPI_config.png)
+![](https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/Windows_DPI_config.PNG)
