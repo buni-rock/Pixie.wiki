@@ -1,15 +1,21 @@
 
-About
-Introduction
-Configurations
-First startup
+# About
+# Introduction
+# Configurations
+## First startup
 In the first start up, the application will pop-up a file chooser window in which the user can select an image. Once the image is selected, a new user configuration window will pop-up.
+
 Products > Pixie - User Manual > screen_config.png
+
 Using this screen the user can configure his preferred DPI size. This step is necessary for Windows (8.1, 10) and Linux operating systems which use a different DPI than the standard one. In Windows 8.1 this can be adjusted using the slider. 
+
 The user can select one of the predefined values, the radio buttons from the Default Values panel, or he can specify a different value using the DPI value text box. Once a selection has been made, the user can press the Preview button; once the button is pressed, the Pixie's GUI will be adjusted accordingly. At this step, the user shall try to choose a value which will stretch/enlarge the GUI at the maximum.
+
 Caution: If the user chooses a greater value than the optimal one, the previously selected image will not be correctly displayed; the image will look like being cropped. In this case, the user has to choose a different DPI value.
+
 During the first startup, we strongly encourage the user to define the Frame and Object attributes. 
-General configurations
+
+# General configurations
 The following general configurations are available
 Products > Pixie - User Manual > General_configurations.png
 Each of these options is further explained while keeping the mouse on top of an option.
