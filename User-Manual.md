@@ -1,3 +1,35 @@
+#### Table Of Contents
+
+[About](#about)
+
+[Introduction](#introduction)
+
+[Configurations](#configurations)
+* [First startup](#first-startup)
+* [General configurations](#general-configurations)
+* [Image export](#image-export)
+* [Object Attributes Definition](#object-attributes-definition)
+* [Frame Attributes Definition](#frame-attributes-definition)
+
+[Image annotation](#image-annotation)
+* [Scene labeling](#scene-labeling)
+* [Bounding Box Labeling](#bounding-box-labeling)
+* [Polygon Labeling](#polygon-labeling)
+* [Semantic Segmentation](#semantic-segmentation)
+    * [Basic usage](#basic-usage)
+    * [Advanced usages](#advanced-usages)
+        * [Filtering](#filtering)
+        * [Highlight](#highlight)
+        * [Brush properties](#brush-properties)
+        * [Semantic segmentation using graphical tablet](#semantic-segmentation-using-graphical-tablet)
+        * [Multi crop object segmentation](#multi-crop-object-segmentation)
+
+[Annexes](#annexes)
+* [GUI Description](#gui-description)
+* [Edit Bounding Box object](#edit-bounding-box-object)
+* [Hotkeys](#hotkeys)
+* [Windows DPI configuration](#windows-dpi-configuration)
+
 # About
 Pixie might be a "yet another" labeling tool, but our goal is to provide a labeling application feature, rich, so that the labeling work will be easier, faster and hopefully it will provide a better ground truth data. Before starting to implement Pixie, we have spent more than 6 months to study what labeling work really means, which are the similarities/differences across various industries/applications, how can we improve the labeling process and maybe most important factor, how can we reduce the human error during labeling process. These are the questions which represent the basis of our labeling application, Pixie. One other fundamental brick is the flexibility, Pixie must be a cross platform application and it must be easily configurable to adapt to new requirements.
 
@@ -77,11 +109,11 @@ The objects attributes definition is done using the configuration window Options
 
 For adding a new attribute, the user has to select one category and then just write the new attribute in the text area located in the lower part of the window and press **Add **button or press **Enter**. In the image above, the Speed limits has been selected, hence writing a value into the text area will add the new attribute in the Speed limits category.
 
-## Frame/Scene Attributes Definition
+## Frame Attributes Definition
 Currently the frame/scene attributes are implemented for automotive industry and they can be defined similarly to [object attributes](#object-attributes-definition). 
 ![](https://github.com/buni-rock/Pixie/blob/master/06_Documentation/images/frame_attributes_window.png)
 
-# Image/Frame annotation
+# Image annotation
 Pixie provides the following options to label images:
 * Scene labeling
 * Bounding Box
