@@ -4,4 +4,4 @@ For further information please check the [user manual](https://github.com/buni-r
 
 Pixie's road map [Road Map](https://github.com/buni-rock/Pixie/wiki/Roadmap)
 
-Known issues/limitations [issues](https://github.com/buni-rock/Pixie/wiki/issues)
+Known issues/limitations [issues](https://github.com/buni-rock/Pixie/wiki/Issues)
