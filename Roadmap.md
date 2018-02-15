@@ -6,9 +6,11 @@ Our road map reveals only the features which will improve the user's interaction
 - implement the edit of the Polygon Objects
 - improve the zooming while editing the Objects
 - add the freehand drawing
+- generalize the GUI to fit to any activity domain but not to be automotive specific anymore
 
-# Release 0.8 - Release date Q2 2018
+# Release 0.8 - Release date Q2-Q3 2018
 - connect Pixie with the annotate.zone website in order to upload labeled data for building open source data-set(s). 
 - add the 3D BBox labeling
+- add OCR labeling
 
 
