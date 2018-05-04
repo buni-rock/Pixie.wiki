@@ -2,9 +2,9 @@
 Our road map reveals only the features which will improve the user's interaction/experience. All the found bugs will be treated with the highest priority and they will be fixed in the on-going release, hence we'll not add them as part of the road map. Beside that, all the small tweaks will also not be mentioned in the road map.
 
 # Release 0.7 - Release date Q1 2018
-- improve the handling of the Edit Objects (BBox, Polygon, Semantic Segmentation)
-- implement the edit of the Polygon Objects
-- improve the zooming while editing the Objects
+- improve the handling of the Edit Objects (BBox, Polygon, Semantic Segmentation) - Done
+- implement the edit of the Polygon Objects - Done
+- improve the zooming while editing the Objects - Partially changed 
 - add the freehand drawing
 - generalize the GUI to fit to any activity domain but not to be automotive specific anymore
 
