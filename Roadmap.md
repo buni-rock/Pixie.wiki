@@ -1,3 +1,6 @@
+# Note
+Due to the very limited resources, Pixie's development has been put on hold.
+
 # Nota Bene
 Our road map reveals only the features which will improve the user's interaction/experience. All the found bugs will be treated with the highest priority and they will be fixed in the on-going release, hence we'll not add them as part of the road map. Beside that, all the small tweaks will also not be mentioned in the road map.
 
